@@ -1,0 +1,28 @@
+[data-ipv-hidden] {
+  display: none !important;
+}
+
+html[data-ipv-on],
+html[data-ipv-on] body {
+  overflow-y: visible !important;
+}
+
+html[data-ipv-on] #scrollview {
+  position: relative !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+#ipv-banner {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: #14532d;
+  color: #fff;
+  font: 600 14px system-ui, sans-serif;
+  text-decoration: none;
+}

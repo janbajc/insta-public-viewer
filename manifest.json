@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Public Viewer for Instagram",
+  "version": "1.2.0",
+  "description": "View public posts and profiles without the login popup. Does not access private accounts.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_title": "Public Viewer",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["lib.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
